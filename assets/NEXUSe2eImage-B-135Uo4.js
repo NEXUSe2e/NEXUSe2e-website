@@ -1,0 +1,1 @@
+import{Bt as e,Et as t,It as n,K as r,jt as i}from"./index-szXo3eFy.js";var a=t(n({__name:`NEXUSe2eImage`,props:{src:{}},setup(t){return(n,a)=>(e(),i(r,{class:`nexus-img`,src:t.src},null,8,[`src`]))}}),[[`__scopeId`,`data-v-ddc076a6`]]);export{a as t};
