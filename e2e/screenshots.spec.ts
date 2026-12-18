@@ -8,7 +8,6 @@ const pages = [
   { name: 'new-docs-overview', path: '/#/new/docs/overview' },
   { name: 'new-docs-routes', path: '/#/new/docs/concepts/routes' },
   { name: 'new-docs-client-auth', path: '/#/new/docs/configuration/client-auth' },
-  { name: 'new-changelog', path: '/#/changelog' },
   { name: 'new-contact', path: '/#/new/contact' },
   { name: 'old-home', path: '/#/home' },
   { name: 'old-solution', path: '/#/solution' }
