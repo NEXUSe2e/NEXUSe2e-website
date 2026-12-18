@@ -33,9 +33,6 @@ export default defineConfig({
     // https://github.com/vuetifyjs/vuetify-loader/tree/master/packages/vite-plugin#readme
     Vuetify()
   ],
-  build: {
-    emptyOutDir: false
-  },
   define: { 'process.env': {} },
   resolve: {
     alias: {

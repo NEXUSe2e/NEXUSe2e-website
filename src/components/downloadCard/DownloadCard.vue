@@ -81,7 +81,9 @@
 <script setup lang="ts">
 import { marked } from 'marked'
 
-const { version, latest } = defineProps<{ version: any; latest: boolean }>()
+import type { Version } from '@/utils/types'
+
+const { version, latest } = defineProps<{ version: Version; latest: boolean }>()
 
 const BASE_URL = 'https://github.com/NEXUSe2e/NEXUSe2e/releases/download'
 

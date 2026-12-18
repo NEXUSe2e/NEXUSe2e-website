@@ -34,7 +34,7 @@ interface DictionaryItem {
 
 const dictionary = ref<DictionaryItem[]>([])
 
-function compare( a : any, b : any ) {
+function compare(a: DictionaryItem, b: DictionaryItem) {
   if ( a.key < b.key ){
     return -1;
   }
