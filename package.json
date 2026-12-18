@@ -5,6 +5,9 @@
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
+    "lint": "eslint .",
+    "test:e2e": "playwright test",
+    "test:e2e:update": "playwright test --update-snapshots",
     "deploy": "npx gh-pages -d dist"
   },
   "dependencies": {
@@ -16,6 +19,7 @@
     "vuetify": "4.3.4"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
     "@trivago/prettier-plugin-sort-imports": "6.0.3",
     "@types/node": "26.6.11",
     "@vitejs/plugin-vue": "6.1.1",
